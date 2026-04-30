@@ -1,0 +1,1 @@
+This project is usefull to check whether the the bins are removed on filling or not, this prevents landfills in the area of bins hence creating a neat and safer environment by collecting trash on time 
